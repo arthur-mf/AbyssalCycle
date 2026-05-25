@@ -1,0 +1,49 @@
+# ---- .NET / mod source ----
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.userprefs
+
+# ---- IDE ----
+.vs/
+.vscode/
+.idea/
+*.swp
+
+# ---- Unity (03_Unity_Project) ----
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]serSettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+.collabignore
+*.unitypackage
+*.apk
+*.aab
+crashlytics-build.properties
+
+# ---- OS / OneDrive ----
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# ---- Claude Code (config locale perso) ----
+.claude/settings.local.json
+
+# ---- Logs & secrets ----
+*.log
+*.secret
+.env
+
+# ---- Build output (regenere a chaque build) ----
+05_Build_Output/*
+!05_Build_Output/.gitkeep
+
+# ---- Gros binaires (versionner via Git LFS si besoin) ----
+*.assetbundle
